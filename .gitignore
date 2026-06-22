@@ -1,0 +1,5 @@
+config.local.sh
+.venv/
+__pycache__/
+*.pyc
+.cursorrules
